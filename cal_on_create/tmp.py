@@ -1,0 +1,11 @@
+import numpy as np
+v_err=np.load('c_err.npy')
+A_err=np.load('A_err.npy')
+cond=np.load('condA_9.npy')
+matrix=np.load('matrix9.npy')
+vec=np.load('vector9.npy')
+print(v_err)
+print(A_err)
+print(cond)
+print(matrix)
+print(vec)
